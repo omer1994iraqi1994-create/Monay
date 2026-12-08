@@ -1,0 +1,6 @@
+{
+  "name": "Earn Iraq – اربح رصيدك",
+  "description": "منصة مكافآت عراقية لجمع النقاط من المهام المعتمدة واستبدالها برصيد آسياسيل وزين العراق وكورك مع لوحة إدارة متكاملة وقاعدة بيانات Firebase آمنة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

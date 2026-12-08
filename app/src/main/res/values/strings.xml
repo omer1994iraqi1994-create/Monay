@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Earn Iraq – اربح رصيدك</string>
+    <string name="app_brand_short">Earn Iraq</string>
+    <string name="app_tagline">منصة المكافآت العراقية الموثوقة لاستبدال النقاط برصيد الهاتف</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_tasks">المهام</string>
+    <string name="nav_wallet">المحفظة</string>
+    <string name="nav_redeem">الاستبدال</string>
+    <string name="nav_profile">حسابي</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_app_logo">شعار تطبيق Earn Iraq</string>
+    <string name="cd_hero_banner">خلفية بطاقة الرصيد</string>
+    <string name="cd_auth_artwork">صورة ترحيبية لمنصة المكافآت</string>
+    <string name="cd_referral_banner">صورة نظام دعوة الأصدقاء</string>
+    <string name="cd_notifications">الإشعارات</string>
+    <string name="cd_toggle_theme">تبديل الوضع الليلي والنهاري</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_profile_avatar">الصورة الشخصية</string>
+    <string name="cd_copy_code">نسخ رمز الإحالة</string>
+    <string name="cd_share_link">مشاركة رابط الدعوة</string>
+    <string name="cd_toggle_password">إظهار أو إخفاء كلمة المرور</string>
+    <string name="cd_admin_panel">لوحة تحكم الإدارة</string>
+    <string name="cd_refresh">تحديث</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_edit">تعديل</string>
+
+    <!-- Status & Mode -->
+    <string name="offline_banner">لا يوجد اتصال بالإنترنت حالياً — يتم حفظ العمليات محلياً بأمان</string>
+    <string name="local_mode_notice">الوضع النشط: قاعدة بيانات محلية مشفّرة (Room SQLite) مع مراجعة يدوية لطلبات الشحن لعدم تفعيل Firebase حالياً.</string>
+    <string name="manual_topup_notice">لا يوجد مزوّد شحن رسمي مربوط حالياً. سيتم إرسال طلبك للمراجعة اليدوية من الإدارة ولن يتم الادعاء بإرسال الرصيد تلقائياً قبل التنفيذ الفعلي.</string>
+    <string name="ssv_ad_notice">لحماية المنصة ومنع المشاهدات المصطنعة، لا تُضاف نقاط الإعلانات عند النقر المحلي. يتطلب تفعيل ربط خادم التحقق (SSV) من شبكة إعلانات معتمدة.</string>
+
+    <!-- Errors & Messages -->
+    <string name="error_generic">حدث خطأ غير متوقع، يرجى المحاولة لاحقاً.</string>
+    <string name="error_invalid_email">يرجى إدخال بريد إلكتروني صحيح.</string>
+    <string name="error_weak_password">كلمة المرور يجب أن تكون 8 أحرف على الأقل وتحتوي على حرف كبير وصغير ورقم.</string>
+    <string name="error_invalid_iraq_phone">يرجى إدخال رقم هاتف عراقي صحيح يطابق شركة الاتصالات المختارة.</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_close">إغلاق</string>
+</resources>
